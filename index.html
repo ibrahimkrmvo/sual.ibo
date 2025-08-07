@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Qapı Oyunu</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1 id="question">Sual yüklənir...</h1>
+    <div class="doors">
+      <div class="door" data-id="0"><span class="option-text"></span></div>
+      <div class="door" data-id="1"><span class="option-text"></span></div>
+      <div class="door" data-id="2"><span class="option-text"></span></div>
+    </div>
+    <div id="message"></div>
+    <button id="nextButton" style="display:none;">Növbəti sual</button>
+    <div id="scoreBox" style="display:none;"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
